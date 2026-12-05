@@ -25,7 +25,7 @@
 
 ### View the Dashboard (no setup required)
 ```bash
-git clone https://github.com/t4hdqm4ckx-cell/saas-metrics-agent.git
+git clone https://github.com/kamilkolacek/saas-metrics-agent.git
 cd saas-metrics-agent
 open dashboard/index.html
 ```

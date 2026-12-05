@@ -16,7 +16,7 @@ No Node.js, no npm, no build step, no API keys required.
 ## 1. Clone the Repository
 
 ```bash
-git clone https://github.com/t4hdqm4ckx-cell/saas-metrics-agent.git
+git clone https://github.com/kamilkolacek/saas-metrics-agent.git
 cd saas-metrics-agent
 ```
 
