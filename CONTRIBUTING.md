@@ -11,7 +11,7 @@ git clone https://github.com/kamilkolacek/saas-metrics-agent.git
 cd saas-metrics-agent
 
 # Install Python dependencies (agent only)
-pip install numpy>=1.24
+pip install "numpy>=1.24"
 
 # Regenerate data and validate
 make data

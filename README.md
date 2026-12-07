@@ -2,8 +2,6 @@
 
 > A fully self-contained B2C SaaS analytics platform with synthetic data generation, interactive dark-mode dashboard, and executive reporting — no backend or API key required.
 
-![Dashboard Preview](docs/assets/preview.png)
-
 ---
 
 ## What Is This?
