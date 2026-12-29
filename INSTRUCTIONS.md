@@ -58,7 +58,7 @@ open docs/executive_deck.html
 Only needed if you want to regenerate the synthetic data.
 
 ```bash
-pip install numpy>=1.24
+pip install "numpy>=1.24"
 ```
 
 ---
