@@ -4,6 +4,14 @@
 
 ---
 
+## Watch it run
+
+**[▶ Watch the SaaS Metrics Agent step by step (2 min 12 s, narrated)](media/SaaS%20Metrics%20Agent%20Step-by-Step%20Video.mp4)**
+
+A narrated walk through one monthly read of the sample data: load and validate 24 months, compute revenue, customers, engagement and unit economics, forecast six months ahead, check the alert rules, and write the summary. The screens are generic mock-ups of the repo's synthetic FlowSync data, and every figure comes from a run of the agent's modules on `data/synthetic_data.json`. The voice is Kokoro (Apache 2.0, open source) and the music is original.
+
+---
+
 ## What Is This?
 
 **FlowSync Metrics Agent** simulates a real B2C SaaS business — a productivity app with three subscription tiers — and generates 24 months of realistic operational data including revenue, churn, user engagement, and unit economics. The data powers a polished, interactive HTML dashboard built for operator and executive audiences.
