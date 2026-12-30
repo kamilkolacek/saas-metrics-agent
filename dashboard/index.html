@@ -645,8 +645,8 @@
     <div class="kpi-card purple">
       <div class="kpi-label">Annual Run Rate</div>
       <div class="kpi-value">$1.08M</div>
-      <span class="kpi-delta up">▲ 361% YoY</span>
-      <div class="kpi-sub">Milestone: 7-figure ARR hit Feb 2026</div>
+      <span class="kpi-delta up">▲ 131% YoY</span>
+      <div class="kpi-sub">Milestone: 7-figure ARR hit Apr 2026</div>
     </div>
     <div class="kpi-card amber">
       <div class="kpi-label">Net Revenue Retention</div>
@@ -691,7 +691,7 @@
   <div class="chart-grid-3">
     <div class="chart-card">
       <div class="chart-title">Revenue by Plan (MRR Stack)</div>
-      <div class="chart-sub">Starter $12 · Pro $29 · Business $79</div>
+      <div class="chart-sub">List price per seat: Starter $12 · Pro $29 · Business $79</div>
       <div class="chart-wrap">
         <canvas id="planStack" aria-label="Revenue by Plan Stacked Chart" role="img"></canvas>
       </div>
@@ -708,15 +708,15 @@
       <div>
         <div class="stat-row">
           <span class="stat-key">Starter (728 users)</span>
-          <span class="stat-val cyan">$8,736 · 23%</span>
+          <span class="stat-val cyan">$21,064 · 23%</span>
         </div>
         <div class="stat-row">
           <span class="stat-key">Pro (490 users)</span>
-          <span class="stat-val purple">$14,210 · 38%</span>
+          <span class="stat-val purple">$34,262 · 38%</span>
         </div>
         <div class="stat-row">
           <span class="stat-key">Business (183 users)</span>
-          <span class="stat-val green">$14,457 · 39%</span>
+          <span class="stat-val green">$34,858 · 39%</span>
         </div>
       </div>
     </div>
@@ -752,13 +752,13 @@
     <div class="kpi-card green">
       <div class="kpi-label">New Customers (May)</div>
       <div class="kpi-value">117</div>
-      <span class="kpi-delta up">▲ +10% MoM</span>
+      <span class="kpi-delta down">▼ −11% MoM</span>
       <div class="kpi-sub">Trial conv. + viral + organic</div>
     </div>
     <div class="kpi-card amber">
       <div class="kpi-label">Monthly Churn Rate</div>
       <div class="kpi-value">3.99%</div>
-      <span class="kpi-delta down">▼ −0.4pp improved YoY</span>
+      <span class="kpi-delta down">▼ −0.2pp improved YoY</span>
       <div class="kpi-sub">58 customers lost this month</div>
     </div>
     <div class="kpi-card cyan">
@@ -794,7 +794,7 @@
   <div class="chart-grid-2">
     <div class="chart-card">
       <div class="chart-title">Monthly Churn Rate Trend</div>
-      <div class="chart-sub">Revenue churn % · target ≤3% (dashed)</div>
+      <div class="chart-sub">Customer churn % · target ≤3% (dashed)</div>
       <div class="chart-wrap">
         <canvas id="churnTrend" aria-label="Churn Rate Trend Chart" role="img"></canvas>
       </div>
@@ -848,7 +848,7 @@
     <div class="kpi-card green">
       <div class="kpi-label">Viral K-Factor</div>
       <div class="kpi-value">0.60</div>
-      <span class="kpi-delta up">▲ +13% YoY</span>
+      <span class="kpi-delta up">▲ +20% YoY</span>
       <div class="kpi-sub">Target: >0.5 ✓ · Healthy virality</div>
     </div>
   </div>
@@ -915,7 +915,7 @@
     <div class="kpi-card amber">
       <div class="kpi-label">Customer Acq. Cost</div>
       <div class="kpi-value">$66</div>
-      <span class="kpi-delta up">▼ −1.3% MoM</span>
+      <span class="kpi-delta up">▼ −17% MoM</span>
       <div class="kpi-sub">Marketing + sales efficiency improving</div>
     </div>
     <div class="kpi-card cyan glow-cyan">
@@ -927,7 +927,7 @@
     <div class="kpi-card purple">
       <div class="kpi-label">CAC Payback Period</div>
       <div class="kpi-value">1.4 mo</div>
-      <span class="kpi-delta up">▼ Best ever (was 2.1 mo)</span>
+      <span class="kpi-delta up">▼ Down from 2.1 mo at launch</span>
       <div class="kpi-sub"><span class="benchmark">✓ Exceptional</span> target &lt;12 mo</div>
     </div>
   </div>
@@ -985,7 +985,7 @@
 // ════════════════════════════════════════════
 const LABELS = ["2024-06","2024-07","2024-08","2024-09","2024-10","2024-11","2024-12","2025-01","2025-02","2025-03","2025-04","2025-05","2025-06","2025-07","2025-08","2025-09","2025-10","2025-11","2025-12","2026-01","2026-02","2026-03","2026-04","2026-05"];
 const MRR = [19569.52,20752.31,21909.68,23160.02,24975.16,26638.65,28779.64,30381.23,31730.58,33729.13,36942.91,39002.94,41509.01,43529.62,46965.14,51216.34,55771.52,60421.63,65140.13,70554.69,75330.15,80223.35,85876.39,90184.17];
-const NEW_MRR = [724.81,728.28,1158.45,1699.89,2732.99,2030.61,3280.5,2463.15,2383.35,3380.0,4456.27,3548.62,4083.12,3419.61,4843.03,6059.19,6022.08,6196.19,6865.3,6980.55,6984.2,6973.57,8222.59,7530.27];
+const NEW_MRR = [2051.1,2089.07,2144.66,2163.22,2732.99,2560.85,3280.5,2848.8,2383.35,3380.0,4456.27,3548.62,4083.12,3419.61,4843.03,6059.19,6022.08,6196.19,6865.3,6980.55,6984.2,6973.57,8222.59,7530.27];
 const EXP_MRR = [175.0,150.0,150.0,175.0,200.0,225.0,250.0,225.0,225.0,250.0,275.0,275.0,275.0,275.0,275.0,375.0,425.0,475.0,525.0,550.0,500.0,575.0,625.0,625.0];
 const CON_MRR = [-34.0,-34.0,-34.0,-34.0,-34.0,-34.0,-34.0,-51.0,-51.0,-51.0,-51.0,-51.0,-68.0,-68.0,-68.0,-68.0,-85.0,-85.0,-102.0,-102.0,-119.0,-119.0,-136.0,-136.0];
 const CHURN_MRR = [-1122.57,-1022.29,-1103.29,-1053.88,-1083.84,-1088.37,-1355.51,-1421.22,-1208.0,-1580.45,-1466.48,-1712.59,-1784.05,-1606.0,-1614.51,-2114.99,-1806.9,-1936.08,-2569.8,-2013.99,-2589.74,-2536.37,-3058.56,-3711.5];
@@ -1007,9 +1007,9 @@ const PAYBACK = [2.12,1.97,1.89,2.24,1.69,1.62,1.8,1.88,1.83,1.97,1.94,1.72,1.58
 const GM = [65.0,66.0,68.0,67.0,70.0,71.0,71.0,71.0,71.0,71.0,73.0,75.0,73.0,74.0,75.0,75.0,75.0,77.0,76.0,77.0,77.0,77.0,78.0,76.0];
 const CHURN_RATE = [5.76,5.26,5.47,4.63,4.74,4.59,4.85,4.53,4.17,4.55,4.0,4.23,4.19,4.2,3.94,4.16,3.74,3.63,4.11,3.11,3.56,3.42,3.53,3.99];
 const ARPU = [48.68,52.54,55.47,57.04,57.28,58.94,59.22,60.4,60.79,61.1,61.16,61.52,61.77,62.1,62.21,62.31,62.45,62.68,62.94,63.16,63.41,63.72,63.99,64.37];
-const S_MRR = [3132,3036,3012,3060,3240,3324,3528,3612,3708,3864,4176,4332,4536,4668,4968,5340,5724,6096,6456,6960,7404,7848,8364,8736];
-const P_MRR = [3248,3248,3277,3422,3712,3915,4263,4466,4698,5017,5568,5916,6351,6699,7308,8062,8845,9657,10498,11310,12035,12760,13601,14210];
-const B_MRR = [2291,2370,2449,2607,3002,3160,3555,3792,4029,4503,5056,5451,5925,6399,7031,7821,8769,9717,10665,11613,12324,13035,13904,14457];
+const S_MRR = [7069,7280,7552,7797,8129,8515,8949,9245,9462,9738,10424,10763,11199,11437,12085,12887,13679,14461,15227,16433,17560,18714,20025,21064];
+const P_MRR = [7330,7789,8217,8720,9314,10029,10813,11431,11988,12643,13899,14698,15681,16414,17777,19456,21137,22909,24760,26703,28543,30427,32563,34262];
+const B_MRR = [5171,5683,6141,6643,7532,8095,9017,9706,10281,11348,12620,13543,14629,15679,17103,18874,20956,23051,25154,27419,29228,31083,33288,34858];
 const COHORT_MATRIX = [[1.0,1.0,0.897,0.831,0.699,0.687,0.715,0.614,0.569,0.555,0.494,0.432],[1.0,0.993,0.931,0.768,0.851,0.706,0.653,0.671,0.659,0.611,0.533,0.528],[0.952,1.0,0.81,0.764,0.809,0.766,0.67,0.579,0.58,0.531,0.49,0.457],[0.95,0.893,0.911,0.782,0.828,0.82,0.668,0.629,0.605,0.551,0.59,0.501],[1.0,0.856,0.884,0.836,0.84,0.713,0.752,0.686,0.589,0.575,0.511,0.569],[0.932,1.0,0.849,0.829,0.841,0.771,0.742,0.672,0.702,0.649,0.536,0.516],[0.97,0.883,0.835,0.863,0.74,0.737,0.654,0.697,0.629,0.629,0.505,0.519],[0.97,1.0,0.924,0.846,0.737,0.815,0.655,0.738,0.686,0.639,0.552,0.535],[1.0,0.985,0.963,0.873,0.882,0.818,0.726,0.634,0.667,0.594,0.577,0.58],[1.0,0.964,0.88,0.789,0.815,0.772,0.65,0.661,0.647,0.614,0.607,0.506],[0.944,0.98,0.845,0.94,0.779,0.851,0.775,0.763,0.674,0.708,0.562,0.612],[1.0,1.0,0.833,0.898,0.798,0.804,0.698,0.716,0.678,0.651,0.543,0.616]];
 
 // ════════════════════════════════════════════

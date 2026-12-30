@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-06-01T20:22:42.995828Z",
+  "generated_at": "2026-12-30T16:42:55.256528Z",
   "schema_version": "1.0",
   "company": "FlowSync",
   "seed": 42,
@@ -15,7 +15,7 @@
       "month": "2024-06",
       "mrr": 19569.52,
       "arr": 234834.3,
-      "new_mrr": 724.81,
+      "new_mrr": 2051.1,
       "expansion_mrr": 175.0,
       "contraction_mrr": 34.0,
       "churned_mrr": 1122.57,
@@ -42,15 +42,15 @@
       "plan_breakdown": {
         "starter": {
           "customers": 261,
-          "mrr": 3132.0
+          "mrr": 7068.59
         },
         "pro": {
           "customers": 112,
-          "mrr": 3248.0
+          "mrr": 7330.39
         },
         "business": {
           "customers": 29,
-          "mrr": 2291.0
+          "mrr": 5170.54
         }
       }
     },
@@ -58,7 +58,7 @@
       "month": "2024-07",
       "mrr": 20752.31,
       "arr": 249027.68,
-      "new_mrr": 728.28,
+      "new_mrr": 2089.07,
       "expansion_mrr": 150.0,
       "contraction_mrr": 34.0,
       "churned_mrr": 1022.29,
@@ -85,15 +85,15 @@
       "plan_breakdown": {
         "starter": {
           "customers": 253,
-          "mrr": 3036.0
+          "mrr": 7280.33
         },
         "pro": {
           "customers": 112,
-          "mrr": 3248.0
+          "mrr": 7788.71
         },
         "business": {
           "customers": 30,
-          "mrr": 2370.0
+          "mrr": 5683.26
         }
       }
     },
@@ -101,7 +101,7 @@
       "month": "2024-08",
       "mrr": 21909.68,
       "arr": 262916.13,
-      "new_mrr": 1158.45,
+      "new_mrr": 2144.66,
       "expansion_mrr": 150.0,
       "contraction_mrr": 34.0,
       "churned_mrr": 1103.29,
@@ -128,15 +128,15 @@
       "plan_breakdown": {
         "starter": {
           "customers": 251,
-          "mrr": 3012.0
+          "mrr": 7552.29
         },
         "pro": {
           "customers": 113,
-          "mrr": 3277.0
+          "mrr": 8216.76
         },
         "business": {
           "customers": 31,
-          "mrr": 2449.0
+          "mrr": 6140.63
         }
       }
     },
@@ -144,7 +144,7 @@
       "month": "2024-09",
       "mrr": 23160.02,
       "arr": 277920.22,
-      "new_mrr": 1699.89,
+      "new_mrr": 2163.22,
       "expansion_mrr": 175.0,
       "contraction_mrr": 34.0,
       "churned_mrr": 1053.88,
@@ -171,15 +171,15 @@
       "plan_breakdown": {
         "starter": {
           "customers": 255,
-          "mrr": 3060.0
+          "mrr": 7797.3
         },
         "pro": {
           "customers": 118,
-          "mrr": 3422.0
+          "mrr": 8719.73
         },
         "business": {
           "customers": 33,
-          "mrr": 2607.0
+          "mrr": 6642.99
         }
       }
     },
@@ -214,15 +214,15 @@
       "plan_breakdown": {
         "starter": {
           "customers": 270,
-          "mrr": 3240.0
+          "mrr": 8129.35
         },
         "pro": {
           "customers": 128,
-          "mrr": 3712.0
+          "mrr": 9313.62
         },
         "business": {
           "customers": 38,
-          "mrr": 3002.0
+          "mrr": 7532.19
         }
       }
     },
@@ -230,7 +230,7 @@
       "month": "2024-11",
       "mrr": 26638.65,
       "arr": 319663.76,
-      "new_mrr": 2030.61,
+      "new_mrr": 2560.85,
       "expansion_mrr": 225.0,
       "contraction_mrr": 34.0,
       "churned_mrr": 1088.37,
@@ -257,15 +257,15 @@
       "plan_breakdown": {
         "starter": {
           "customers": 277,
-          "mrr": 3324.0
+          "mrr": 8514.94
         },
         "pro": {
           "customers": 135,
-          "mrr": 3915.0
+          "mrr": 10028.88
         },
         "business": {
           "customers": 40,
-          "mrr": 3160.0
+          "mrr": 8094.83
         }
       }
     },
@@ -300,15 +300,15 @@
       "plan_breakdown": {
         "starter": {
           "customers": 294,
-          "mrr": 3528.0
+          "mrr": 8948.93
         },
         "pro": {
           "customers": 147,
-          "mrr": 4263.0
+          "mrr": 10813.29
         },
         "business": {
           "customers": 45,
-          "mrr": 3555.0
+          "mrr": 9017.42
         }
       }
     },
@@ -316,7 +316,7 @@
       "month": "2025-01",
       "mrr": 30381.23,
       "arr": 364574.71,
-      "new_mrr": 2463.15,
+      "new_mrr": 2848.8,
       "expansion_mrr": 225.0,
       "contraction_mrr": 51.0,
       "churned_mrr": 1421.22,
@@ -343,15 +343,15 @@
       "plan_breakdown": {
         "starter": {
           "customers": 301,
-          "mrr": 3612.0
+          "mrr": 9244.9
         },
         "pro": {
           "customers": 154,
-          "mrr": 4466.0
+          "mrr": 11430.71
         },
         "business": {
           "customers": 48,
-          "mrr": 3792.0
+          "mrr": 9705.61
         }
       }
     },
@@ -386,15 +386,15 @@
       "plan_breakdown": {
         "starter": {
           "customers": 309,
-          "mrr": 3708.0
+          "mrr": 9461.76
         },
         "pro": {
           "customers": 162,
-          "mrr": 4698.0
+          "mrr": 11987.96
         },
         "business": {
           "customers": 51,
-          "mrr": 4029.0
+          "mrr": 10280.86
         }
       }
     },
@@ -429,15 +429,15 @@
       "plan_breakdown": {
         "starter": {
           "customers": 322,
-          "mrr": 3864.0
+          "mrr": 9737.7
         },
         "pro": {
           "customers": 173,
-          "mrr": 5017.0
+          "mrr": 12643.38
         },
         "business": {
           "customers": 57,
-          "mrr": 4503.0
+          "mrr": 11348.05
         }
       }
     },
@@ -472,15 +472,15 @@
       "plan_breakdown": {
         "starter": {
           "customers": 348,
-          "mrr": 4176.0
+          "mrr": 10423.89
         },
         "pro": {
           "customers": 192,
-          "mrr": 5568.0
+          "mrr": 13898.52
         },
         "business": {
           "customers": 64,
-          "mrr": 5056.0
+          "mrr": 12620.5
         }
       }
     },
@@ -515,15 +515,15 @@
       "plan_breakdown": {
         "starter": {
           "customers": 361,
-          "mrr": 4332.0
+          "mrr": 10762.52
         },
         "pro": {
           "customers": 204,
-          "mrr": 5916.0
+          "mrr": 14697.84
         },
         "business": {
           "customers": 69,
-          "mrr": 5451.0
+          "mrr": 13542.58
         }
       }
     },
@@ -558,15 +558,15 @@
       "plan_breakdown": {
         "starter": {
           "customers": 378,
-          "mrr": 4536.0
+          "mrr": 11199.43
         },
         "pro": {
           "customers": 219,
-          "mrr": 6351.0
+          "mrr": 15680.69
         },
         "business": {
           "customers": 75,
-          "mrr": 5925.0
+          "mrr": 14628.89
         }
       }
     },
@@ -601,15 +601,15 @@
       "plan_breakdown": {
         "starter": {
           "customers": 389,
-          "mrr": 4668.0
+          "mrr": 11437.37
         },
         "pro": {
           "customers": 231,
-          "mrr": 6699.0
+          "mrr": 16413.65
         },
         "business": {
           "customers": 81,
-          "mrr": 6399.0
+          "mrr": 15678.6
         }
       }
     },
@@ -644,15 +644,15 @@
       "plan_breakdown": {
         "starter": {
           "customers": 414,
-          "mrr": 4968.0
+          "mrr": 12084.88
         },
         "pro": {
           "customers": 252,
-          "mrr": 7308.0
+          "mrr": 17777.04
         },
         "business": {
           "customers": 89,
-          "mrr": 7031.0
+          "mrr": 17103.22
         }
       }
     },
@@ -687,15 +687,15 @@
       "plan_breakdown": {
         "starter": {
           "customers": 445,
-          "mrr": 5340.0
+          "mrr": 12886.74
         },
         "pro": {
           "customers": 278,
-          "mrr": 8062.0
+          "mrr": 19455.6
         },
         "business": {
           "customers": 99,
-          "mrr": 7821.0
+          "mrr": 18874.01
         }
       }
     },
@@ -730,15 +730,15 @@
       "plan_breakdown": {
         "starter": {
           "customers": 477,
-          "mrr": 5724.0
+          "mrr": 13678.81
         },
         "pro": {
           "customers": 305,
-          "mrr": 8845.0
+          "mrr": 21137.16
         },
         "business": {
           "customers": 111,
-          "mrr": 8769.0
+          "mrr": 20955.54
         }
       }
     },
@@ -773,15 +773,15 @@
       "plan_breakdown": {
         "starter": {
           "customers": 508,
-          "mrr": 6096.0
+          "mrr": 14461.34
         },
         "pro": {
           "customers": 333,
-          "mrr": 9657.0
+          "mrr": 22908.98
         },
         "business": {
           "customers": 123,
-          "mrr": 9717.0
+          "mrr": 23051.32
         }
       }
     },
@@ -816,15 +816,15 @@
       "plan_breakdown": {
         "starter": {
           "customers": 538,
-          "mrr": 6456.0
+          "mrr": 15226.64
         },
         "pro": {
           "customers": 362,
-          "mrr": 10498.0
+          "mrr": 24759.81
         },
         "business": {
           "customers": 135,
-          "mrr": 10665.0
+          "mrr": 25153.68
         }
       }
     },
@@ -859,15 +859,15 @@
       "plan_breakdown": {
         "starter": {
           "customers": 580,
-          "mrr": 6960.0
+          "mrr": 16432.78
         },
         "pro": {
           "customers": 390,
-          "mrr": 11310.0
+          "mrr": 26703.26
         },
         "business": {
           "customers": 147,
-          "mrr": 11613.0
+          "mrr": 27418.65
         }
       }
     },
@@ -902,15 +902,15 @@
       "plan_breakdown": {
         "starter": {
           "customers": 617,
-          "mrr": 7404.0
+          "mrr": 17559.56
         },
         "pro": {
           "customers": 415,
-          "mrr": 12035.0
+          "mrr": 28542.59
         },
         "business": {
           "customers": 156,
-          "mrr": 12324.0
+          "mrr": 29227.99
         }
       }
     },
@@ -945,15 +945,15 @@
       "plan_breakdown": {
         "starter": {
           "customers": 654,
-          "mrr": 7848.0
+          "mrr": 18713.93
         },
         "pro": {
           "customers": 440,
-          "mrr": 12760.0
+          "mrr": 30426.83
         },
         "business": {
           "customers": 165,
-          "mrr": 13035.0
+          "mrr": 31082.58
         }
       }
     },
@@ -988,15 +988,15 @@
       "plan_breakdown": {
         "starter": {
           "customers": 697,
-          "mrr": 8364.0
+          "mrr": 20024.82
         },
         "pro": {
           "customers": 469,
-          "mrr": 13601.0
+          "mrr": 32563.07
         },
         "business": {
           "customers": 176,
-          "mrr": 13904.0
+          "mrr": 33288.5
         }
       }
     },
@@ -1031,15 +1031,15 @@
       "plan_breakdown": {
         "starter": {
           "customers": 728,
-          "mrr": 8736.0
+          "mrr": 21063.79
         },
         "pro": {
           "customers": 490,
-          "mrr": 14210.0
+          "mrr": 34262.41
         },
         "business": {
           "customers": 183,
-          "mrr": 14457.0
+          "mrr": 34857.97
         }
       }
     }
