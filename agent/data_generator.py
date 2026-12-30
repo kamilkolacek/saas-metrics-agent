@@ -188,6 +188,9 @@ class DataGenerator:
             prior_mrr = mrr
             mrr = max(mrr * (1 + growth * 0.3),
                       prior_mrr + new_mrr + expansion_mrr - contraction_mrr - churned_mrr)
+            # When the growth path wins, the extra MRR is new business. Book it as new MRR
+            # so prior + new + expansion - contraction - churned always equals ending MRR.
+            new_mrr = mrr - (prior_mrr + expansion_mrr - contraction_mrr - churned_mrr)
 
             arr = mrr * 12
             nrr = (prior_mrr + expansion_mrr - contraction_mrr - churned_mrr) / max(prior_mrr, 1) * 100
@@ -203,10 +206,19 @@ class DataGenerator:
             pro_c = int(customers * pro_frac)
             biz_c = max(0, customers - starter_c - pro_c)
 
+            # Split total MRR across plans in proportion to customers x list price, so the
+            # plan MRR adds up to total MRR. List prices are per seat; customers average
+            # more than one seat, which is why total MRR is above customers x list price.
+            list_value = {
+                "starter": starter_c * PLAN_PRICES["starter"],
+                "pro": pro_c * PLAN_PRICES["pro"],
+                "business": biz_c * PLAN_PRICES["business"],
+            }
+            list_total = max(sum(list_value.values()), 1)
             plan_breakdown = {
-                "starter": {"customers": starter_c, "mrr": starter_c * PLAN_PRICES["starter"]},
-                "pro":     {"customers": pro_c,     "mrr": pro_c * PLAN_PRICES["pro"]},
-                "business":{"customers": biz_c,     "mrr": biz_c * PLAN_PRICES["business"]},
+                "starter": {"customers": starter_c, "mrr": mrr * list_value["starter"] / list_total},
+                "pro":     {"customers": pro_c,     "mrr": mrr * list_value["pro"] / list_total},
+                "business":{"customers": biz_c,     "mrr": mrr * list_value["business"] / list_total},
             }
 
             # --- Engagement ---

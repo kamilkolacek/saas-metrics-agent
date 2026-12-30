@@ -47,9 +47,16 @@ def test_plan_mrr_sums_to_approximately_total_mrr():
             + s.plan_breakdown['pro']['mrr']
             + s.plan_breakdown['business']['mrr']
         )
-        # Plan MRR is computed independently, allow 30% delta
-        ratio = plan_sum / s.mrr if s.mrr > 0 else 0
-        assert 0.3 < ratio < 3.0, f"Plan MRR ratio {ratio:.2f} out of range for {s.month}"
+        # Plan MRR is a split of total MRR, so it must add back to it (to the cent, after rounding)
+        assert abs(plan_sum - s.mrr) < 0.05, f"Plan MRR {plan_sum:,.2f} != MRR {s.mrr:,.2f} for {s.month}"
+
+
+def test_mrr_bridge_reconciles():
+    gen = DataGenerator(seed=42, months=24)
+    snapshots = gen.generate()
+    for prev, s in zip(snapshots, snapshots[1:]):
+        bridge = prev.mrr + s.new_mrr + s.expansion_mrr - s.contraction_mrr - s.churned_mrr
+        assert abs(bridge - s.mrr) < 0.05, f"MRR bridge {bridge:,.2f} != MRR {s.mrr:,.2f} for {s.month}"
 
 
 def test_plan_customer_counts_sum_to_total():
@@ -111,6 +118,7 @@ if __name__ == '__main__':
         test_churn_rate_improves_over_time,
         test_trial_conversion_improves,
         test_plan_mrr_sums_to_approximately_total_mrr,
+        test_mrr_bridge_reconciles,
         test_plan_customer_counts_sum_to_total,
         test_ltv_cac_ratio_is_positive,
         test_reproducible_with_same_seed,

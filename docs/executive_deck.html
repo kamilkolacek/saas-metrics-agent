@@ -569,22 +569,22 @@
     <div class="kpi-box c">
       <div class="kpi-box-label">Avg New MRR/mo</div>
       <div class="kpi-box-value" style="font-size:24px;color:var(--cyan)">$4.5K</div>
-      <div class="kpi-box-note">+$7.5K peak in Apr 2026</div>
+      <div class="kpi-box-note">+$8.2K peak in Apr 2026</div>
     </div>
     <div class="kpi-box g">
       <div class="kpi-box-label">Avg Expansion MRR</div>
-      <div class="kpi-box-value" style="font-size:24px;color:var(--green)">$358</div>
+      <div class="kpi-box-value" style="font-size:24px;color:var(--green)">$336</div>
       <div class="kpi-box-note">Growing with Business tier mix</div>
     </div>
     <div class="kpi-box a">
       <div class="kpi-box-label">Avg Churned MRR</div>
-      <div class="kpi-box-value" style="font-size:24px;color:var(--amber)">$1.9K</div>
+      <div class="kpi-box-value" style="font-size:24px;color:var(--amber)">$1.8K</div>
       <div class="kpi-box-note">Increasing — retention priority</div>
     </div>
     <div class="kpi-box p">
       <div class="kpi-box-label">ARR Run Rate</div>
       <div class="kpi-box-value" style="font-size:24px;color:var(--purple)">$1.08M</div>
-      <div class="kpi-box-note">Crossed $1M in Feb 2026 ✓</div>
+      <div class="kpi-box-note">Crossed $1M in Apr 2026 ✓</div>
     </div>
   </div>
 
@@ -610,7 +610,7 @@
     </div>
     <div class="chart-zone">
       <div class="chart-zone-title">Monthly Churn Rate</div>
-      <div class="chart-zone-sub">Revenue churn % · 3% target (dashed)</div>
+      <div class="chart-zone-sub">Customer churn % · 3% target (dashed)</div>
       <div style="height:240px;position:relative;">
         <canvas id="s4-churn"></canvas>
       </div>
@@ -847,7 +847,7 @@
       <div><span class="risk-sev high">HIGH</span></div>
       <div class="risk-text">
         <strong>NRR Below 100% — Expansion Revenue Gap</strong>
-        <span>Current NRR of 96.3% means we lose $3.70 for every $100 in existing MRR annually without new customers. Root cause: low upgrade rate from Starter → Pro. Expansion MRR is only $625/mo on $90K MRR base.</span>
+        <span>Current NRR of 96.3% means we lose $3.75 for every $100 in existing MRR each month without new customers. Root cause: low upgrade rate from Starter → Pro. Expansion MRR is only $625/mo on $90K MRR base.</span>
       </div>
       <div class="risk-owner">Owner: Product + CS<br><strong style="color:var(--cyan)">Q3 Priority</strong></div>
     </div>
@@ -865,7 +865,7 @@
       <div><span class="risk-sev med">MEDIUM</span></div>
       <div class="risk-text">
         <strong>MoM Growth Rate Deceleration</strong>
-        <span>MoM growth moderated from 18% (early) to 5% (May 2026). Expected at scale, but requires new growth channels (paid, partnerships, enterprise) to sustain ARR targets through 2027.</span>
+        <span>MoM growth moderated from a 9.5% peak (Apr 2025) to 5% (May 2026). Expected at scale, but requires new growth channels (paid, partnerships, enterprise) to sustain ARR targets through 2027.</span>
       </div>
       <div class="risk-owner">Owner: Growth + Marketing<br><strong style="color:var(--cyan)">2026 Planning</strong></div>
     </div>
@@ -936,7 +936,7 @@
       </div>
       <div>
         <div class="roadmap-title">Team & Collaboration Features</div>
-        <div class="roadmap-desc">Business plan expansion: real-time collaboration, shared workspaces, team admin. Drive Business tier mix from 13% to 20% of revenue.</div>
+        <div class="roadmap-desc">Business plan expansion: real-time collaboration, shared workspaces, team admin. Drive Business tier mix from 13% to 20% of customers.</div>
       </div>
       <div class="roadmap-impact">ARPU +$8<br><span style="font-size:10px;color:var(--muted)">NRR 110%+ unlock</span></div>
     </div>
@@ -999,7 +999,7 @@
 <script>
 const LABELS = ["2024-06","2024-07","2024-08","2024-09","2024-10","2024-11","2024-12","2025-01","2025-02","2025-03","2025-04","2025-05","2025-06","2025-07","2025-08","2025-09","2025-10","2025-11","2025-12","2026-01","2026-02","2026-03","2026-04","2026-05"];
 const MRR = [19569.52,20752.31,21909.68,23160.02,24975.16,26638.65,28779.64,30381.23,31730.58,33729.13,36942.91,39002.94,41509.01,43529.62,46965.14,51216.34,55771.52,60421.63,65140.13,70554.69,75330.15,80223.35,85876.39,90184.17];
-const NEW_MRR = [724.81,728.28,1158.45,1699.89,2732.99,2030.61,3280.5,2463.15,2383.35,3380.0,4456.27,3548.62,4083.12,3419.61,4843.03,6059.19,6022.08,6196.19,6865.3,6980.55,6984.2,6973.57,8222.59,7530.27];
+const NEW_MRR = [2051.1,2089.07,2144.66,2163.22,2732.99,2560.85,3280.5,2848.8,2383.35,3380.0,4456.27,3548.62,4083.12,3419.61,4843.03,6059.19,6022.08,6196.19,6865.3,6980.55,6984.2,6973.57,8222.59,7530.27];
 const EXP_MRR = [175.0,150.0,150.0,175.0,200.0,225.0,250.0,225.0,225.0,250.0,275.0,275.0,275.0,275.0,275.0,375.0,425.0,475.0,525.0,550.0,500.0,575.0,625.0,625.0];
 const CON_MRR = [-34.0,-34.0,-34.0,-34.0,-34.0,-34.0,-34.0,-51.0,-51.0,-51.0,-51.0,-51.0,-68.0,-68.0,-68.0,-68.0,-85.0,-85.0,-102.0,-102.0,-119.0,-119.0,-136.0,-136.0];
 const CHURN_MRR = [-1122.57,-1022.29,-1103.29,-1053.88,-1083.84,-1088.37,-1355.51,-1421.22,-1208.0,-1580.45,-1466.48,-1712.59,-1784.05,-1606.0,-1614.51,-2114.99,-1806.9,-1936.08,-2569.8,-2013.99,-2589.74,-2536.37,-3058.56,-3711.5];

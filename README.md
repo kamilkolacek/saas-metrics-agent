@@ -60,16 +60,18 @@ open docs/executive_deck.html
 ### Subscription Tiers
 | Tier | Price | Features |
 |------|-------|----------|
-| Starter | $12/mo | 5 workspaces, 1GB storage |
-| Pro | $29/mo | Unlimited workspaces, 50GB, AI features |
-| Business | $79/mo | Team collaboration, SSO, priority support |
+| Starter | $12/seat/mo | 5 workspaces, 1GB storage |
+| Pro | $29/seat/mo | Unlimited workspaces, 50GB, AI features |
+| Business | $79/seat/mo | Team collaboration, SSO, priority support |
+
+Customers average more than one seat, so plan MRR is total MRR split by each plan's customers × list price.
 
 ### Synthetic Data Characteristics
 - **24 months** of monthly snapshots (Jun 2024 – May 2026)
 - Realistic **seasonality** (Q4 peaks, summer dips)
 - **Cohort-based** churn (newer customers churn more)
 - **Expansion revenue** from plan upgrades
-- Viral growth modeled with **K-factor** (0.3–0.7)
+- Viral growth modeled with **K-factor** (0.3–0.6)
 
 ---
 
@@ -125,7 +127,7 @@ saas-metrics-agent/
 | Metric | Current | Description |
 |--------|---------|-------------|
 | Total Customers | 1,401 | Active paying subscribers |
-| New Customers (MoM) | +623 | Gross new additions |
+| New Customers (MoM) | +117 | Gross new additions |
 | Monthly Churn | 3.99% | % of customers lost |
 | Trial Conversion | 21% | Trial → Paid rate |
 
@@ -135,12 +137,12 @@ saas-metrics-agent/
 | MAU | 5,455 | Monthly Active Users |
 | DAU | 2,522 | Daily Active Users |
 | Stickiness | 46.2% | DAU / MAU ratio |
-| Viral K-factor | 0.62 | Average invites × conv |
+| Viral K-factor | 0.60 | Average invites × conv |
 
 ### Unit Economics
 | Metric | Current | Description |
 |--------|---------|-------------|
-| LTV | $1,612 | Lifetime Value (avg) |
+| LTV | $1,612 | Lifetime Value (latest month) |
 | CAC | $66 | Customer Acquisition Cost |
 | LTV:CAC | 24.3× | Health ratio (target >3×) |
 | Payback Period | 1.4 mo | Months to recover CAC |
