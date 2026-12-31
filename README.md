@@ -149,6 +149,12 @@ saas-metrics-agent/
 
 ---
 
+## Client docs
+
+[`client docs/`](client%20docs/) holds consulting materials built from the sample data and the agent's own modules, each as a PDF: an executive memo to the CFO, a controls and risk memo, a board presentation, a two-page SaaS metrics dashboard, a client pitch deck with a 4-week pilot, and an overview and instructions guide. The decks are also editable PowerPoint, and the folder's README lists the data differences the documents work around.
+
+---
+
 ## Tech Stack
 - **Frontend**: Vanilla HTML5, CSS3 (custom properties), ES6 JavaScript
 - **Charts**: [Chart.js 4.x](https://www.chartjs.org/) via CDN
